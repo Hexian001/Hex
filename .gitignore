@@ -16,6 +16,9 @@
 # next.js
 /.next/
 /out/
+/desk/.next/
+/desk/node_modules/
+/desk/.pglite/
 
 # production
 /build
